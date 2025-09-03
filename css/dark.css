@@ -1,0 +1,189 @@
+body:has(.nav-mode input:checked) {
+    .nav-mode .light {
+        display: block;
+        color: white;
+    }
+
+    /* nav */
+    .nav-mode .dark {
+        display: none;
+    }
+
+
+    .nav {
+        background-color: #171717;
+        color: #ffff;
+
+    }
+    .nav .menu i{
+        color: white;
+    }
+
+    .nav-logo::after {
+        background-color: #C17E1F;
+    }
+
+    .nav-logo a {
+        color: white;
+    }
+
+    .nav ul a {
+        color: #7f7f90;
+    }
+
+    .nav-links ul li a::after {
+        background-color: #C17E1F;
+    }
+
+
+
+    /* home */
+    .home {
+        background-color: #252525;
+    }
+
+    .home h2 {
+        color: white;
+    }
+
+    .home p {
+        color: #9f9f9f;
+    }
+
+    .home .book {
+        background-color: #C17E1F;
+    }
+
+    .home .watch {
+        color: white;
+    }
+
+    .home .home-btn i {
+        color: white;
+    }
+
+    /* chefs */
+    .Proffesional {
+        background-color: #202020;
+    }
+
+    .Proffesional p {
+        color: #9f9f9f;
+    }
+
+    .Proffesional h1 {
+        color: white;
+    }
+
+    .Proffesional span.red {
+        color: #C17E1F;
+    }
+    .chefs{
+        background-color: #171717;
+        border: 0;
+    }
+
+    .chefs h2 {
+        color: white;
+    }
+
+    .chefs span,
+    .chefs p {
+        color: #9f9f9f;
+
+    }
+    /* gallery */
+    .gallery{
+        background-color: #171717;
+    }
+    .gallery p{
+        color: #9f9f9f;
+    }
+    .gallery span{
+        color: #C17E1F;
+    }
+    .gallery h1{
+        color: white;
+    }
+
+    /* contact */
+    .contact{
+        background-color: #202020;
+    }
+    .contact .cont-head p{
+        color: #9f9f9f;
+    }
+    .contact .cont-head h2{
+        color: white;
+    }
+    .contact .cont-head span.red{
+        color: #C17E1F;
+    }
+    .contact .cont-detail .icon-cont{
+        background-color: #C17E1F;
+        
+    }
+    .contact .cont-detail .icon-cont i{
+        color: #171717;
+    }
+     .contact .cont-detail .inner .addres{
+        background-color: #0D0D0D;
+        color: white;
+     }
+     .contact .cont-detail .inner .email{
+        background-color: #0D0D0D;
+        color: white;
+     }
+     .contact .cont-detail .inner .hour{
+        background-color: #0D0D0D;
+        color: white;
+     }
+     .contact .cont-detail .inner .hour span{
+        color: white;
+     }
+     .contact .cont-detail .inner .call{
+        background-color: #0D0D0D;
+        color: white;
+     }
+
+     .cont-tab{
+        background-color: #171717;
+     }
+      .cont-tab button{
+        background-color: #C17E1F;
+        color: #0D0D0D;
+      }
+    /* footer */
+    .footer .item-1-head h2::after{
+        background-color: #C17E1F;
+    }
+    .email-btn{
+        background-color: #C17E1F;
+        color: #0D0D0D;
+    }
+    .footer .item-3-link i{
+        color: #C17E1F;
+    }
+
+/* ===========================> */
+}
+
+/* ================> */
+body:has(.home:target):has(.nav-mode input:checked) .home-link,
+body:has(.Proffesional:target):has(.nav-mode input:checked) .Proffesional-link,
+body:has(.gallery:target):has(.nav-mode input:checked) .gallery-link,
+body:has(.contact:target):has(.nav-mode input:checked) .contact-link {
+    color: white;
+}
+
+body:has(.home:target):has(.nav-mode input:checked) .home-link::after,
+body:has(.Proffesional:target):has(.nav-mode input:checked) .Proffesional-link::after,
+body:has(.gallery:target):has(.nav-mode input:checked) .gallery-link::after,
+body:has(.contact:target):has(.nav-mode input:checked) .contact-link::after {
+    width: 100%;
+}
+    body:has(.nav-links:target):has(.nav-mode input:checked) .nav {
+
+    height: 100vh;
+    background-color: #fff5;
+}
